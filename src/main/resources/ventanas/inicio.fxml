@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="489.0" prefWidth="762.0" style="-fx-background-color: #121212;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.uniEventos.controladores.InicioControlador">
+   <children>
+      <Pane layoutX="186.0" layoutY="25.0" prefHeight="439.0" prefWidth="390.0" style="-fx-background-color: #212121; -fx-background-radius: 10;">
+         <children>
+            <Button fx:id="btnRealizarCompra" layoutX="38.0" layoutY="149.0" mnemonicParsing="false" onAction="#comprar" prefHeight="45.0" prefWidth="316.0" style="-fx-background-radius: 10;" text="Realizar Compra">
+               <font>
+                  <Font name="Segoe UI Bold" size="16.0" />
+               </font>
+            </Button>
+            <Button layoutX="39.0" layoutY="246.0" mnemonicParsing="false" onAction="#misCompras" prefHeight="45.0" prefWidth="316.0" style="-fx-background-radius: 10;" text="Mis Compras">
+               <font>
+                  <Font name="Segoe UI Bold" size="16.0" />
+               </font>
+            </Button>
+            <Label alignment="CENTER" layoutX="27.0" layoutY="35.0" prefHeight="57.0" prefWidth="339.0" text="Menú" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="40.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+      <Button layoutX="14.0" layoutY="441.0" mnemonicParsing="false" onAction="#volver" prefHeight="21.0" prefWidth="83.0" style="-fx-background-radius: 10;" text="Volver">
+         <font>
+            <Font name="Segoe UI Bold" size="12.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="240.0" prefWidth="440.0" style="-fx-background-color: #121212;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.uniEventos.controladores.VentanaCodigoActivacionControlador">
+      <children>
+          <Label layoutX="9.0" layoutY="33.0" text="Ingrese el código de activación que ha recibido en su correo electrónico:" textFill="WHITE">
+         <font>
+            <Font name="Segoe UI Bold" size="13.0" />
+         </font></Label>
+          <Label fx:id="lblCorreo" layoutX="9.0" layoutY="57.0" prefHeight="17.0" prefWidth="165.0" textFill="WHITE">
+         <font>
+            <Font name="Segoe UI" size="13.0" />
+         </font></Label>
+          <TextField fx:id="txtCodigo" layoutX="155.0" layoutY="120.0" promptText="Código de activación" />
+          <Button fx:id="btnAceptar" layoutX="199.0" layoutY="164.0" onAction="#aceptar" text="Aceptar">
+         <font>
+            <Font name="Segoe UI Bold" size="12.0" />
+         </font></Button>
+      </children>
+   </AnchorPane>

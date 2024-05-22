@@ -1,0 +1,80 @@
+@startuml
+package "co.edu.uniquindio.uniEventos.model" {
+
+    class Cliente {
+        -String cédula
+        -String nombre
+        -String numero
+        -String email
+        -String contraseña
+        -String codigoActivacion
+        -boolean validado
+        -boolean primerCompraRealizada
+        -boolean primerRegistroRealizado
+        +boolean isValidado()
+        +void setValidado(boolean validado)
+        +boolean isPrimerCompraRealizada()
+        +void setPrimerCompraRealizada(boolean primerCompraRealizada)
+        +boolean isPrimerRegistroRealizado()
+        +void setPrimerRegistroRealizado(boolean primerRegistroRealizado)
+    }
+
+    class Compra {
+        -Cliente cliente
+        -Evento evento
+        -int cantidad
+        -Localidad localidad
+        -Cupon cupon
+        -Factura factura
+    }
+
+    class Cupon {
+        -String codigo
+        -LocalDate fechaInicio
+        -LocalDate fechaFin
+        -float porcentaje
+    }
+
+    class Evento {
+        -String nombre
+        -String ciudad
+        -String descripcion
+        -String direccion
+        -String imagen
+        -Tipo tipo
+        -LocalDate fecha
+        -ArrayList<Localidad> localidad
+    }
+
+    class Factura {
+        -double valor1
+        -double valor2
+        -LocalDate fecha
+        -String descripcion
+        +Factura(double valor1, double valor2)
+        +Factura(double valor1, double valor2, LocalDate fecha, String descripcion)
+    }
+
+    class Localidad {
+        -float precio
+        -int capacidad
+        -String nombre
+    }
+
+    enum Tipo {
+        CONCIERTO
+        TEATRO
+        DEPORTE
+        FESTIVAL
+        OTRO
+    }
+
+    Cliente "1" -- "1.." Compra
+    Evento "1" -- "1.." Compra
+    Localidad "1" -- "1.." Compra
+    Cupon "0..1" -- "1.." Compra
+    Factura "1" -- "1.." Compra
+    Evento "1" -- "1.." Localidad
+
+}
+@enduml

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="489.0" prefWidth="762.0" style="-fx-background-color: #121212;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.uniEventos.controladores.AdministrarEventosController">
+   <children>
+      <Pane layoutX="32.0" layoutY="25.0" prefHeight="439.0" prefWidth="699.0" style="-fx-background-color: #212121; -fx-background-radius: 10;">
+         <children>
+            <Label alignment="CENTER" layoutX="31.0" layoutY="9.0" prefHeight="57.0" prefWidth="339.0" text="Eventos" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="28.0" />
+               </font>
+            </Label>
+            <Button layoutX="21.0" layoutY="402.0" mnemonicParsing="false" onAction="#volver" prefHeight="21.0" prefWidth="83.0" style="-fx-background-radius: 10;" text="Volver">
+               <font>
+                  <Font name="Segoe UI Bold" size="12.0" />
+               </font>
+            </Button>
+            <Separator layoutX="402.0" layoutY="11.0" orientation="VERTICAL" prefHeight="418.0" prefWidth="6.0" />
+            <Label alignment="CENTER" layoutX="389.0" layoutY="9.0" prefHeight="57.0" prefWidth="339.0" text="Creación Evento" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="28.0" />
+               </font>
+            </Label>
+            <TableView fx:id="tablaEventos" layoutX="21.0" layoutY="104.0" prefHeight="225.0" prefWidth="360.0">
+               <columns>
+                  <TableColumn fx:id="columnaNombre" prefWidth="90.0" text="Nombre" />
+                  <TableColumn fx:id="columnaCiudad" prefWidth="90.0" text="Ciudad" />
+                  <TableColumn fx:id="columnaFecha" prefWidth="90.0" text="Fecha" />
+                  <TableColumn fx:id="columnaTipo" prefWidth="90.0" text="Tipo" />
+               </columns>
+            </TableView>
+            <TextField fx:id="nombre" layoutX="417.0" layoutY="112.0" prefHeight="25.0" prefWidth="122.0" />
+            <Button fx:id="bttCrear" layoutX="520.0" layoutY="386.0" mnemonicParsing="false" onAction="#crear" prefHeight="33.0" prefWidth="77.0" style="-fx-background-radius: 10;" text="Crear">
+               <font>
+                  <Font name="Segoe UI Bold" size="12.0" />
+               </font>
+            </Button>
+            <Label alignment="TOP_LEFT" layoutX="417.0" layoutY="81.0" prefHeight="23.0" prefWidth="154.0" text="Nombre" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label alignment="TOP_LEFT" layoutX="417.0" layoutY="145.0" prefHeight="23.0" prefWidth="154.0" text="Ciudad" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label alignment="TOP_LEFT" layoutX="417.0" layoutY="269.0" prefHeight="23.0" prefWidth="154.0" text="Tipo" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <Button layoutX="21.0" layoutY="352.0" mnemonicParsing="false" onAction="#eliminar" prefHeight="21.0" prefWidth="83.0" style="-fx-background-radius: 10;" text="Eliminar">
+               <font>
+                  <Font name="Segoe UI Bold" size="12.0" />
+               </font>
+            </Button>
+            <TextField fx:id="descripcion" layoutX="417.0" layoutY="237.0" prefHeight="25.0" prefWidth="122.0" />
+            <Label alignment="TOP_LEFT" layoutX="417.0" layoutY="206.0" prefHeight="23.0" prefWidth="154.0" text="Descripcion" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="imagen" layoutX="559.0" layoutY="112.0" prefHeight="25.0" prefWidth="122.0" />
+            <DatePicker fx:id="fecha" layoutX="559.0" layoutY="174.0" prefHeight="25.0" prefWidth="122.0" />
+            <Label alignment="TOP_LEFT" layoutX="559.0" layoutY="81.0" prefHeight="23.0" prefWidth="154.0" text="Imagen" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label alignment="TOP_LEFT" layoutX="559.0" layoutY="145.0" prefHeight="23.0" prefWidth="154.0" text="Fecha" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label alignment="TOP_LEFT" layoutX="559.0" layoutY="269.0" prefHeight="23.0" prefWidth="154.0" text="Localidad" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="direccion" layoutX="559.0" layoutY="237.0" prefHeight="25.0" prefWidth="122.0" />
+            <Label alignment="TOP_LEFT" layoutX="559.0" layoutY="206.0" prefHeight="23.0" prefWidth="154.0" text="Direccion" textFill="WHITE">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="ciudad" layoutX="417.0" layoutY="173.0" prefHeight="25.0" prefWidth="122.0" />
+            <ComboBox fx:id="localidad" layoutX="561.0" layoutY="300.0" prefHeight="25.0" prefWidth="122.0" />
+            <ComboBox fx:id="tipo" layoutX="417.0" layoutY="300.0" prefHeight="25.0" prefWidth="122.0" />
+            <Button fx:id="bttEliminar" layoutX="561.0" layoutY="334.0" mnemonicParsing="false" onAction="#eliminarLocalidad" prefHeight="23.0" prefWidth="44.0" style="-fx-background-radius: 10;">
+               <font>
+                  <Font name="Segoe UI Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <ImageView fx:id="imgEliminar" fitHeight="21.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" />
+               </graphic>
+            </Button>
+            <Button fx:id="bttAgregar" layoutX="636.0" layoutY="334.0" mnemonicParsing="false" onAction="#agregarLocalidad" prefHeight="23.0" prefWidth="44.0" style="-fx-background-radius: 10;">
+               <font>
+                  <Font name="Segoe UI Bold" size="12.0" />
+               </font>
+               <graphic>
+                  <ImageView fx:id="imgAgregar" fitHeight="21.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" />
+               </graphic>
+            </Button>
+            <Button layoutX="253.0" layoutY="352.0" mnemonicParsing="false" onAction="#filtrar" prefHeight="23.0" prefWidth="128.0" style="-fx-background-radius: 10;" text="Filtrar Recaudación">
+               <font>
+                  <Font name="Segoe UI Bold" size="12.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

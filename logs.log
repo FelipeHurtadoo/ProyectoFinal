@@ -1,0 +1,267 @@
+may 19, 2024 1:09:41 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 1:11:03 A. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104697206
+may 19, 2024 1:12:55 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 1:14:20 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 10:11:25 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 10:12:05 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 10:16:15 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:01:13 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:03:10 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:03:10 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:06:09 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:06:09 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:06:25 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:06:25 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:08:26 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:08:26 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:08:26 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerLocalidades
+GRAVE: co.edu.uniquindio.uniEventos.model.Localidad; local class incompatible: stream classdesc serialVersionUID = -7566553174498150825, local class serialVersionUID = 199217091071591063
+may 19, 2024 11:11:15 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:11:15 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:11:15 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerLocalidades
+GRAVE: null
+may 19, 2024 11:13:13 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:13:13 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:13:13 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerLocalidades
+GRAVE: null
+may 19, 2024 11:27:59 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:27:59 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:27:59 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerLocalidades
+GRAVE: null
+may 19, 2024 11:29:33 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:29:33 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerClientes
+GRAVE: null
+may 19, 2024 11:29:33 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerEventos
+GRAVE: null
+may 19, 2024 11:29:33 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:29:33 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerLocalidades
+GRAVE: null
+may 19, 2024 11:40:04 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:40:04 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerClientes
+GRAVE: null
+may 19, 2024 11:40:05 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:41:10 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:41:10 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerClientes
+GRAVE: null
+may 19, 2024 11:41:10 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:53:31 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:53:31 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerClientes
+GRAVE: null
+may 19, 2024 11:53:32 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 11:57:10 A. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104804234
+may 19, 2024 11:59:52 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:59:52 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerEventos
+GRAVE: null
+may 19, 2024 11:59:52 A. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 12:04:32 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 12:04:32 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 12:25:40 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 12:25:41 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 12:41:36 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 12:41:37 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 12:46:08 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 12:46:08 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 2:18:58 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 2:18:58 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerClientes
+GRAVE: null
+may 19, 2024 2:18:59 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 2:20:10 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104804234
+may 19, 2024 2:23:19 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 2:23:20 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 2:31:53 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 2:31:54 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 2:35:17 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 2:35:19 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 6:02:37 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 6:02:38 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCompras
+GRAVE: null
+may 19, 2024 6:02:38 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 6:11:53 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 6:11:54 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCompras
+GRAVE: null
+may 19, 2024 6:11:54 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: null
+may 19, 2024 6:43:15 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 6:51:02 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 6:56:25 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 7:08:13 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 7:10:20 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 7:11:12 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104804234
+may 19, 2024 7:13:16 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 9:37:03 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 9:54:50 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 9:56:41 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 9:59:13 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 10:01:08 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104697206
+may 19, 2024 11:24:47 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:28:19 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:29:35 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:32:03 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 19, 2024 11:34:03 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+<<<<<<< HEAD
+may 20, 2024 7:30:44 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 7:32:24 A. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1090272263
+=======
+may 20, 2024 8:09:06 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 12:53:20 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 1:07:45 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 1:13:57 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+>>>>>>> 6e52576aa126fce73b7a2cdcb7dfebfa2c9996ad
+may 20, 2024 9:42:11 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 9:49:52 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104804234
+may 20, 2024 10:44:50 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 10:44:51 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCompras
+GRAVE: co.edu.uniquindio.uniEventos.model.Factura; local class incompatible: stream classdesc serialVersionUID = -585295758111558563, local class serialVersionUID = 7434815163218097749
+may 20, 2024 10:49:05 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 10:49:05 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCompras
+GRAVE: co.edu.uniquindio.uniEventos.model.Factura; local class incompatible: stream classdesc serialVersionUID = -585295758111558563, local class serialVersionUID = 1
+may 20, 2024 10:52:34 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 10:53:28 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104804234
+may 20, 2024 11:04:26 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 11:12:07 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 11:22:17 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 11:24:21 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 11:28:28 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 11:30:39 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 11:32:06 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:40:42 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:40:42 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:40:42 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:40:42 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:40:42 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:41:18 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:41:18 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:41:18 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:41:18 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:41:18 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:43:04 A. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 11:43:56 A. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104697206
+may 21, 2024 12:10:49 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 12:12:08 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 12:14:17 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 12:14:26 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 12:16:42 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 12:45:35 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 4:19:55 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 4:24:46 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 4:29:31 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 4:37:06 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 4:38:22 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 4:45:59 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 21, 2024 4:49:07 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1104804234
+may 21, 2024 4:54:40 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion

@@ -1,0 +1,52 @@
+may 20, 2024 11:00:31 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 11:00:31 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerClientes
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:31 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerEventos
+GRAVE: src\main\resources\persistencia\eventos.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:31 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerLocalidades
+GRAVE: src\main\resources\persistencia\localidades.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:31 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCompras
+GRAVE: src\main\resources\persistencia\compras.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:31 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: src\main\resources\persistencia\cupones.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:37 P. M. co.edu.uniquindio.uniEventos.model.UniEventos escribirCliente
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:37 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1234567890
+may 20, 2024 11:00:46 P. M. co.edu.uniquindio.uniEventos.model.UniEventos escribirCliente
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:46 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1234567890
+may 20, 2024 11:00:46 P. M. co.edu.uniquindio.uniEventos.model.UniEventos escribirCliente
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:59 P. M. co.edu.uniquindio.uniEventos.model.UniEventos escribirCliente
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:00:59 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1234567890
+may 20, 2024 11:03:15 P. M. co.edu.uniquindio.uniEventos.model.UniEventos <init>
+INFORMACIÓN: Se crea una nueva instancia de la aplicacion
+may 20, 2024 11:03:16 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerClientes
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:16 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerEventos
+GRAVE: src\main\resources\persistencia\eventos.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:16 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerLocalidades
+GRAVE: src\main\resources\persistencia\localidades.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:16 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCompras
+GRAVE: src\main\resources\persistencia\compras.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:16 P. M. co.edu.uniquindio.uniEventos.model.UniEventos leerCupones
+GRAVE: src\main\resources\persistencia\cupones.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:24 P. M. co.edu.uniquindio.uniEventos.model.UniEventos escribirCliente
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:24 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1234567890
+may 20, 2024 11:03:40 P. M. co.edu.uniquindio.uniEventos.model.UniEventos escribirCliente
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:40 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1234567890
+may 20, 2024 11:03:40 P. M. co.edu.uniquindio.uniEventos.model.UniEventos escribirCliente
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:52 P. M. co.edu.uniquindio.uniEventos.model.UniEventos escribirCliente
+GRAVE: src\main\resources\persistencia\clientes.ser (El sistema no puede encontrar la ruta especificada)
+may 20, 2024 11:03:52 P. M. co.edu.uniquindio.uniEventos.model.UniEventos registrarCliente
+INFORMACIÓN: Se ha registrado un nuevo usuario con identificacion: 1234567890

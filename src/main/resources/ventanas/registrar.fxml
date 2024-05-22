@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="450" prefWidth="450" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.uniEventos.controladores.RegistrarControlador">
+    <padding>
+        <Insets bottom="15" left="15" right="15" top="15" />
+    </padding>
+
+    <Label layoutX="133.0" layoutY="49.0" style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-family: 'Segoe UI'; -fx-font-weight: bold;" text="Registro de Usuario">
+      <font>
+         <Font name="Segoe UI Bold" size="14.0" />
+      </font></Label>
+
+    <Label layoutX="88.0" layoutY="118.0" style="-fx-text-fill: white; -fx-font-family: 'Segoe UI'; -fx-font-weight: bold; -fx-font-size: 16px;" text="Cédula:" />
+    <TextField fx:id="txtCedula" layoutX="190.0" layoutY="113.0" style="-fx-font-family: 'Segoe UI'; -fx-font-size: 16px;" />
+
+    <Label layoutX="82.0" layoutY="162.0" style="-fx-text-fill: white; -fx-font-family: 'Segoe UI'; -fx-font-weight: bold; -fx-font-size: 16px;" text="Nombre:" />
+    <TextField fx:id="txtNombre" layoutX="189.0" layoutY="157.0" style="-fx-font-family: 'Segoe UI'; -fx-font-size: 16px;" />
+
+    <Label layoutX="82.0" layoutY="206.0" style="-fx-text-fill: white; -fx-font-family: 'Segoe UI'; -fx-font-weight: bold; -fx-font-size: 16px;" text="Número:" />
+    <TextField fx:id="txtNumero" layoutX="189.0" layoutY="201.0" style="-fx-font-family: 'Segoe UI'; -fx-font-size: 16px;" />
+
+    <Label layoutX="93.0" layoutY="250.0" style="-fx-text-fill: white; -fx-font-family: 'Segoe UI'; -fx-font-weight: bold; -fx-font-size: 16px;" text="Email:" />
+    <TextField fx:id="txtEmail" layoutX="189.0" layoutY="245.0" style="-fx-font-family: 'Segoe UI'; -fx-font-size: 16px;" />
+
+    <Label layoutX="71.0" layoutY="295.0" style="-fx-text-fill: white; -fx-font-family: 'Segoe UI'; -fx-font-weight: bold; -fx-font-size: 16px;" text="Contraseña:" />
+    <PasswordField fx:id="txtContraseña" layoutX="189.0" layoutY="290.0" style="-fx-font-family: 'Segoe UI'; -fx-font-size: 16px;" />
+
+    <HBox alignment="CENTER" layoutX="124.0" layoutY="362.0" spacing="10">
+        <Button onAction="#volverAtras" style="-fx-background-color: white; -fx-text-fill: black; -fx-font-family: 'Segoe UI'; -fx-font-size: 16px;" text="Volver Atrás">
+            <font>
+                <Font name="Segoe UI" size="12.0" />
+            </font></Button>
+        <Button onAction="#registrarUsuario" style="-fx-background-color: white; -fx-text-fill: black; -fx-font-family: 'Segoe UI'; -fx-font-size: 16px;" text="Registrar">
+            <font>
+                <Font name="Segoe UI" size="12.0" />
+            </font></Button>
+    </HBox>
+</AnchorPane>
